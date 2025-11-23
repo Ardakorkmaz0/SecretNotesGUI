@@ -7,7 +7,7 @@ window.title("Top Secret")
 window.geometry("500x100")
 window.minsize(400,750)
 window.config(padx=20, pady=20)
-image = PhotoImage(file= "C:\\Users\\Arda6\\OneDrive\\Desktop\\pngtree-top-secret-icon-cartoon-style-png-image_1959361.png")
+image = PhotoImage(file= "img.png")
 image_label = Label(window,image=image)
 image_label.pack(side="top")
 
